@@ -1,5 +1,7 @@
 # Hi, I'm Kittiphop ( ´ ▽ ` )ﾉ
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&width=520&lines=building+things+to+cure+my+laziness;NASA+Space+Apps+2026+Global+Nominee;probably+debugging+something+rn)](https://github.com/salapa0)
+
 High school student on the Computer Engineering track at **SWU Demonstration School**, Bangkok.
 I like building things that save me from my own laziness (￣▽￣;), things around whatever I'm into, and things for competitions.
 
@@ -43,3 +45,5 @@ Most of my projects are built with AI assistance. I design, direct, test, and ow
 [029842@spsm.ac.th](mailto:029842@spsm.ac.th)
 
 <sub>currently: probably debugging something (╯°□°)╯︵ ┻━┻ … ┬─┬ノ( º _ ºノ)</sub>
+
+<sub>kaomoji of the day: <!--KAOMOJI:START-->(=^･ω･^=)<!--KAOMOJI:END--></sub>
