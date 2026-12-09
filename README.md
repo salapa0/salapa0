@@ -46,4 +46,4 @@ Most of my projects are built with AI assistance. I design, direct, test, and ow
 
 <sub>currently: probably debugging something (╯°□°)╯︵ ┻━┻ … ┬─┬ノ( º _ ºノ)</sub>
 
-<sub>kaomoji of the day: <!--KAOMOJI:START-->(=^･ω･^=)<!--KAOMOJI:END--></sub>
+<sub>kaomoji of the day: <!--KAOMOJI:START-->( •_•)>⌐■-■<!--KAOMOJI:END--></sub>
